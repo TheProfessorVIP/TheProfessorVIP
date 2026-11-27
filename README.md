@@ -4,8 +4,9 @@
 ### Software Developer • Algorithmic Trader • Quantitative Tools Architect
 
 [![Website](https://img.shields.io/badge/🌐_Official_Website-the--professor.vip-d4af37?style=for-the-badge)](https://the-professor.vip/)
-[![Trading Bots](https://img.shields.io/badge/Algo_Trading-Bots_&_Automation-0f3540?style=for-the-badge)](#)
-[![Indicators](https://img.shields.io/badge/Custom_Indicators-PineScript_&_Python-12404b?style=for-the-badge)](#)
+[![Telegram Channel](https://img.shields.io/badge/📢_Telegram_Channel-Latest_Updates-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/the_ProfessorVip)
+[![Telegram Bot](https://img.shields.io/badge/🤖_Subscriptions_&_Free_Tools-@The__Professor__HQ__bot-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/The_Professor_HQ_bot)
+[![TradingView](https://img.shields.io/badge/📈_TradingView-Indicators_&_Charts-131722?style=for-the-badge&logo=tradingview&logoColor=white)](https://www.tradingview.com/u/the-professorVip/)
 
 </div>
 
@@ -19,18 +20,21 @@ I am a **Software Developer & Financial Markets Trader** specializing in designi
 
 ---
 
+### 🔗 Official Links & Tools | الروابط والقنوات الرسمية
+
+- 🌐 **Official Platform | المنصة الرسمية:** **[the-professor.vip](https://the-professor.vip/)** — غرفتنا الخاصة، المؤشرات الاحترافية، وأدوات التحليل المتقدمة.
+- 🤖 **Subscriptions & Free Tools Bot | بوت الاشتراكات والأدوات المجانية:** **[@The_Professor_HQ_bot](https://t.me/The_Professor_HQ_bot)** — البوت الرسمي للاشتراكات والوصول إلى أدوات مجانية للمتداولين.
+- 📢 **Public Telegram Channel | قناة التيليجرام المفتوحة:** **[t.me/the_ProfessorVip](https://t.me/the_ProfessorVip)** — قناة مفتوحة للجميع لمتابعة كل جديد من تحليلات وتحديثات وأدوات.
+- 📈 **TradingView Profile | حساب تريدينج فيو:** **[tradingview.com/u/the-professorVip](https://www.tradingview.com/u/the-professorVip/)** — المؤشرات الفنية المنشورة والشارتات والتحليلات.
+
+---
+
 ### 🛠️ What I Build | مجالات العمل والتطوير
 
 - 🤖 **Automated Trading Bots:** Spot & algorithmic execution systems, risk management engines, and real-time market scanners.
 - 📊 **Custom Indicators & Charting Tools:** Advanced price action, Elliott Wave, liquidity, Smart Money Concepts (SMC), and quantitative indicators.
 - ⚙️ **Automation & AI Workflows:** Full-stack automation pipelines, desktop tools, and Telegram/Web integrations.
 - 🌙 **Open-Source Community Projects:** Free tools built to benefit the community.
-
----
-
-### 🌐 Official Platform | المنصة الرسمية
-
-👉 **[the-professor.vip](https://the-professor.vip/)** — Explore our trading room, custom indicators, and professional analysis tools.
 
 ---
 
